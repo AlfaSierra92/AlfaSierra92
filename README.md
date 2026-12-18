@@ -8,7 +8,7 @@
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AlfaSierra92&theme=nord&layout=compact)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-255%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-255%20hrs%2031%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-10%20hrs%2041%20mins-blue?style=flat)
 
@@ -49,40 +49,45 @@ Sunday                   93 commits          █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   2 mins              ██████████████████████░░░   89.43 % 
-Other                    0 secs              ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
+Other                    1 hr 40 mins        ███████████░░░░░░░░░░░░░░   43.51 % 
+Markdown                 1 hr 8 mins         ███████░░░░░░░░░░░░░░░░░░   29.38 % 
+Python                   55 mins             ██████░░░░░░░░░░░░░░░░░░░   23.73 % 
+HTML                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
+Shell                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 
 🔥 Editors: 
-VS Code                  3 mins              █████████████████████████   100.00 % 
+Claude Code              2 hrs 8 mins        ██████████████░░░░░░░░░░░   55.22 % 
+VS Code                  1 hr 43 mins        ███████████░░░░░░░░░░░░░░   44.78 % 
 
 🐱‍💻 Projects: 
-native80211p             2 mins              ██████████████████████░░░   89.43 % 
-import-time-from-types-im0 secs              ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
+native80211p             3 hrs 24 mins       ██████████████████████░░░   88.23 % 
+import-time-from-types-im27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
 
 💻 Operating System: 
-Mac                      3 mins              █████████████████████████   100.00 % 
+Mac                      3 hrs 51 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 0 secs (10.57%)
+⏱ AI Coding Time: 3 hrs 48 mins (98.73%)
 
-✍️ 0 lines written by AI, 142 lines written by hand (0.0% AI-written)
+✍️ 682 lines written by AI, 142 lines written by hand (82.77% AI-written)
 
-🔤 27,123 Input Tokens, 282 Output Tokens
+🔤 887,731 Input Tokens, 287,779 Output Tokens
 
-💵 $0.25 Estimated AI Cost This Week
+💵 $16.77 Estimated AI Cost This Week
 
-🧠 1 AI Sessions, 1 AI Prompts
+🧠 8 AI Sessions, 53 AI Prompts
 
+Opus                     819 lines           █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📄 Detailed Prompter — average 1,277 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+🤖 AI-Driven — 82.77% of written lines came from AI
+📝 Concise Prompter — average 499 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 14.78% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -98,7 +103,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-17 UTC
+ Last Updated on 2026-12-18 UTC
 <!--END_SECTION:waka-->
 
 <!--
