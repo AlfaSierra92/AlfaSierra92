@@ -8,9 +8,9 @@
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AlfaSierra92&theme=nord&layout=compact)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-255%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-256%20hrs%206%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-10%20hrs%2041%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-11%20hrs%2022%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -49,45 +49,48 @@ Sunday                   93 commits          █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    1 hr 40 mins        ███████████░░░░░░░░░░░░░░   43.51 % 
-Markdown                 1 hr 8 mins         ███████░░░░░░░░░░░░░░░░░░   29.38 % 
-Python                   55 mins             ██████░░░░░░░░░░░░░░░░░░░   23.73 % 
-HTML                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
-Shell                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
+Other                    1 hr 53 mins        ██████████░░░░░░░░░░░░░░░   40.63 % 
+Python                   1 hr 21 mins        ███████░░░░░░░░░░░░░░░░░░   29.45 % 
+Markdown                 1 hr 8 mins         ██████░░░░░░░░░░░░░░░░░░░   24.47 % 
+HTML                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
+TeX                      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 8 mins        ██████████████░░░░░░░░░░░   55.22 % 
-VS Code                  1 hr 43 mins        ███████████░░░░░░░░░░░░░░   44.78 % 
+Claude Code              2 hrs 23 mins       █████████████░░░░░░░░░░░░   51.66 % 
+VS Code                  2 hrs 7 mins        ███████████░░░░░░░░░░░░░░   45.82 % 
+Codex Vscode             6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
 
 🐱‍💻 Projects: 
-native80211p             3 hrs 24 mins       ██████████████████████░░░   88.23 % 
-import-time-from-types-im27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
+native80211p             3 hrs 35 mins       ███████████████████░░░░░░   77.52 % 
+import-time-from-types-im39 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
+protocols-benchmarking-to15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
+_Journal_____Protocols_Be7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
 
 💻 Operating System: 
-Mac                      3 hrs 51 mins       █████████████████████████   100.00 % 
+Mac                      4 hrs 38 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 48 mins (98.73%)
+⏱ AI Coding Time: 4 hrs 30 mins (97.06%)
 
-✍️ 682 lines written by AI, 142 lines written by hand (82.77% AI-written)
+✍️ 705 lines written by AI, 142 lines written by hand (83.23% AI-written)
 
-🔤 887,731 Input Tokens, 287,779 Output Tokens
+🔤 989,210 Input Tokens, 305,730 Output Tokens
 
-💵 $16.77 Estimated AI Cost This Week
+💵 $18.52 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 53 AI Prompts
+🧠 11 AI Sessions, 65 AI Prompts
 
-Opus                     819 lines           █████████████████████████   100.00 % 
+Opus                     842 lines           █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 82.77% of written lines came from AI
-📝 Concise Prompter — average 499 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 14.78% of changed lines were hand-edited
+🤖 AI-Driven — 83.23% of written lines came from AI
+📝 Concise Prompter — average 425 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 14.43% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -103,7 +106,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-19 UTC
+ Last Updated on 2026-12-20 UTC
 <!--END_SECTION:waka-->
 
 <!--
