@@ -49,48 +49,46 @@ Sunday                   93 commits          █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    1 hr 53 mins        ██████████░░░░░░░░░░░░░░░   40.63 % 
-Python                   1 hr 21 mins        ███████░░░░░░░░░░░░░░░░░░   29.45 % 
-Markdown                 1 hr 8 mins         ██████░░░░░░░░░░░░░░░░░░░   24.47 % 
-HTML                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
-TeX                      7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+Other                    44 mins             ██████████████░░░░░░░░░░░   54.62 % 
+Python                   29 mins             █████████░░░░░░░░░░░░░░░░   36.44 % 
+TeX                      7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 23 mins       █████████████░░░░░░░░░░░░   51.66 % 
-VS Code                  2 hrs 7 mins        ███████████░░░░░░░░░░░░░░   45.82 % 
-Codex Vscode             6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
+VS Code                  59 mins             ██████████████████░░░░░░░   72.26 % 
+Claude Code              15 mins             █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
+Codex Vscode             6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
 
 🐱‍💻 Projects: 
-native80211p             3 hrs 35 mins       ███████████████████░░░░░░   77.52 % 
-import-time-from-types-im39 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
-protocols-benchmarking-to15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
-_Journal_____Protocols_Be7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+import-time-from-types-im39 mins             ████████████░░░░░░░░░░░░░   48.17 % 
+native80211p             19 mins             ██████░░░░░░░░░░░░░░░░░░░   23.69 % 
+protocols-benchmarking-to15 mins             █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
+_Journal_____Protocols_Be7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
 
 💻 Operating System: 
-Mac                      4 hrs 38 mins       █████████████████████████   100.00 % 
+Mac                      1 hr 22 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 30 mins (97.06%)
+⏱ AI Coding Time: 1 hr 13 mins (90.04%)
 
-✍️ 705 lines written by AI, 142 lines written by hand (83.23% AI-written)
+✍️ 23 lines written by AI, 142 lines written by hand (13.94% AI-written)
 
-🔤 989,210 Input Tokens, 305,730 Output Tokens
+🔤 345,944 Input Tokens, 22,087 Output Tokens
 
-💵 $18.52 Estimated AI Cost This Week
+💵 $5.63 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 65 AI Prompts
+🧠 6 AI Sessions, 23 AI Prompts
 
-Opus                     842 lines           █████████████████████████   100.00 % 
+Opus                     23 lines            █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 83.23% of written lines came from AI
-📝 Concise Prompter — average 425 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 14.43% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 13.94% of written lines came from AI
+📝 Concise Prompter — average 207 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 86.06% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -106,7 +104,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-21 UTC
+ Last Updated on 2026-12-22 UTC
 <!--END_SECTION:waka-->
 
 <!--
