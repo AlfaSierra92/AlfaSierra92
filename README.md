@@ -49,46 +49,22 @@ Sunday                   93 commits          █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   26 mins             ██████████████░░░░░░░░░░░   57.96 % 
-Other                    12 mins             ███████░░░░░░░░░░░░░░░░░░   26.27 % 
-TeX                      7 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  23 mins             █████████████░░░░░░░░░░░░   51.05 % 
-Claude Code              15 mins             ████████░░░░░░░░░░░░░░░░░   33.89 % 
-Codex Vscode             6 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.06 % 
+VS Code                  0 secs              █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-protocols-benchmarking-to15 mins             ████████░░░░░░░░░░░░░░░░░   33.89 % 
-import-time-from-types-im12 mins             ███████░░░░░░░░░░░░░░░░░░   26.27 % 
-native80211p             11 mins             ██████░░░░░░░░░░░░░░░░░░░   24.07 % 
-_Journal_____Protocols_Be7 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      46 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 41 mins (88.76%)
-
-✍️ 23 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 101,479 Input Tokens, 17,951 Output Tokens
-
-💵 $1.74 Estimated AI Cost This Week
-
-🧠 3 AI Sessions, 12 AI Prompts
-
-Opus                     23 lines            █████████████████████████   100.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 98 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -104,7 +80,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-25 UTC
+ Last Updated on 2026-12-26 UTC
 <!--END_SECTION:waka-->
 
 <!--
